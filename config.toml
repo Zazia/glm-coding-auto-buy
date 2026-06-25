@@ -1,0 +1,14 @@
+[plan]
+target = "Pro"            # 目标套餐: Lite | Pro | Max
+
+[time]
+restock_hour = 10         # 补货时间（北京时间，24小时制）
+restock_minute = 0
+warm_start_sec = -30      # 预热开始: 补货前30秒 (9:59:30)
+rush_start_sec = -3       # 极速开始: 补货前3秒 (9:59:57)
+window_end_sec = 180      # 窗口结束: 补货后180秒 (10:03:00)
+max_retries = 100         # 最大重试次数
+
+[proxy]
+enabled = true            # 是否使用代理
+server = "127.0.0.1:7890" # 代理地址（Clash 默认端口）
